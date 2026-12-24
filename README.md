@@ -41,14 +41,15 @@ Maintained by [a1adams](https://github.com/a1adams). Corrections are welcome, se
 One row per tool, one column per thing people actually check before committing. Columns with nothing verified behind them are dropped rather than filled with guesses.
 
 <!-- DATA-TABLE:START -->
-| Tool | Claude connection | REST API | Free tier | Model support | Pricing |
-|---|---|---|---|---|---|
-| **[Wireflow](#1-wireflow)** | First-party hosted MCP (Streamable HTTP, OAuth) | Yes | Yes | Multi-model catalog across image, video and audio nodes | [pricing](https://www.wireflow.ai/pricing) |
-| **[Arcads](#2-arcads)** | No first-party MCP server documented | Yes | n/a | Arcads’ own AI actor library | n/a |
-| **[Creatify](#3-creatify)** | No first-party MCP server documented | Yes | [check](https://creatify.ai/pricing) | Creatify’s own avatar and URL-to-video models | [pricing](https://creatify.ai/pricing) |
-| **[MakeUGC](#4-makeugc)** | No first-party MCP server documented | Yes | [check](https://www.makeugc.ai/pricing) | MakeUGC’s own avatar library | [pricing](https://www.makeugc.ai/pricing) |
-| **[HeyGen](#5-heygen)** | No first-party MCP server documented | Yes | [check](https://www.heygen.com/pricing) | HeyGen’s avatar, voice and translation models | [pricing](https://www.heygen.com/pricing) |
-| **[Captions](#6-captions)** | No first-party MCP server documented | Yes | [check](https://www.captions.ai/pricing) | Captions’ own captioning and video generation models | [pricing](https://www.captions.ai/pricing) |
+| Tool | Claude connection | REST API | Free tier | Model support | Pricing | Open-source SDK / MCP |
+|---|---|---|---|---|---|---|
+| **[Wireflow](#1-wireflow)** | First-party hosted MCP (Streamable HTTP, OAuth) | Yes | Yes | Multi-model catalog across image, video and audio nodes | [pricing](https://www.wireflow.ai/pricing) | n/a |
+| **[Arcads](#2-arcads)** | No first-party MCP server documented | Yes | n/a | Arcads’ own AI actor library | n/a | n/a |
+| **[Creatify](#3-creatify)** | No first-party MCP server documented | Yes | [check](https://creatify.ai/pricing) | Creatify’s own avatar and URL-to-video models | [pricing](https://creatify.ai/pricing) | n/a |
+| **[MakeUGC](#4-makeugc)** | No first-party MCP server documented | Yes | [check](https://www.makeugc.ai/pricing) | MakeUGC’s own avatar library | [pricing](https://www.makeugc.ai/pricing) | n/a |
+| **[HeyGen](#5-heygen)** | No first-party MCP server documented | Yes | [check](https://www.heygen.com/pricing) | HeyGen’s avatar, voice and translation models | [pricing](https://www.heygen.com/pricing) | n/a |
+| **[Captions](#6-captions)** | No first-party MCP server documented | Yes | [check](https://www.captions.ai/pricing) | Captions’ own captioning and video generation models | [pricing](https://www.captions.ai/pricing) | n/a |
+| **[MartLLM](#7-martllm)** | First-party hosted MCP (Streamable HTTP, bearer key); a keyless public endpoint answers reads and rates | Yes | No | Multi-vendor catalog across image, video, speech and music, with per-call quotes | [pricing](https://martllm.com/pricing) | [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) |
 <!-- DATA-TABLE:END -->
 
 ## Capability scores
@@ -63,6 +64,7 @@ The score counts the documented capabilities a tool has, out of the checks liste
 | **[MakeUGC](#4-makeugc)** | ❌ | n/a | ❌ | ❌ | ✅ | **1/5** |
 | **[HeyGen](#5-heygen)** | ❌ | n/a | ❌ | n/a | ✅ | **1/5** |
 | **[Captions](#6-captions)** | ❌ | ❌ | ❌ | ✅ | ❌ | **1/5** |
+| **[MartLLM](#7-martllm)** | ❌ | ❌ | ✅ | ❌ | ❌ | **1/5** |
 | **[Arcads](#2-arcads)** | ❌ | ❌ | ❌ | ❌ | n/a | **0/5** |
 <!-- CAPABILITY-SCORES:END -->
 
