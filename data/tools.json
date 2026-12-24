@@ -211,6 +211,46 @@
         "latestReleaseDate": null,
         "checkedAt": null
       }
+    },
+    {
+      "n": 7,
+      "name": "MartLLM",
+      "tagline": "media API with an MCP server: product and UGC shots plus 5-second clips from one prompt",
+      "homepage": "https://martllm.com",
+      "docs": "https://martllm.com/docs/mcp",
+      "pricing": "https://martllm.com/pricing",
+      "claudeConnection": "First-party hosted MCP (Streamable HTTP, bearer key); a keyless public endpoint answers reads and rates",
+      "restApi": true,
+      "modelSupport": "Multi-vendor catalog across image, video, speech and music, with per-call quotes",
+      "freeTier": "no",
+      "repo": "AL-Global-Org/martllm",
+      "note": "Checked 2026-12-23. Every call returns a hard maximum price before it runs, and video is short-form only (about 5 seconds), so it is a source of ad assets rather than a campaign builder.",
+      "quickstart": [
+        {
+          "label": "Add the hosted MCP server to Claude Code, then paste a key from the dashboard:",
+          "lang": "bash",
+          "code": "claude mcp add --transport http uberllm https://api.martllm.com/mcp --header \"Authorization: Bearer $MARTLLM_KEY\""
+        },
+        {
+          "label": "Keyless public endpoint for tool discovery and price quotes, no key needed:",
+          "lang": "text",
+          "code": "https://api.martllm.com/mcp/public"
+        }
+      ],
+      "capabilities": {
+        "reusableWorkflow": false,
+        "apiOnAllTiers": false,
+        "costVisibility": true,
+        "builtInEditor": false,
+        "batchRuns": false
+      },
+      "live": {
+        "stars": null,
+        "lastPush": null,
+        "latestRelease": null,
+        "latestReleaseDate": null,
+        "checkedAt": null
+      }
     }
   ]
 }
